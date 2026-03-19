@@ -14,7 +14,7 @@ def read_blue_values(filename=BLUE_FILE):
     script_dir = os.path.dirname(os.path.abspath(__file__))
     full_path = os.path.join(script_dir, filename)
 # Look at one target from blue_value.txt per each round
-
+#test
 
     values = []
     try:
